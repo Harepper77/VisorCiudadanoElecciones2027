@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132b29"><title>Visor Ciudadano · Demo literaria</title>
+  <link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Ir al contenido</a>
+<header class="hero"><div class="wrap"><p class="eyebrow">Prototipo interactivo · Elecciones 2027</p><h1>Visor <em>Ciudadano</em></h1><p>Explora cómo podrían organizarse contiendas, perfiles y fuentes.</p><strong class="warning">DEMO FICTICIA · Personajes y lugares literarios · No son candidaturas reales</strong></div></header>
+<main id="main" class="wrap">
+  <section class="intro"><div><p class="eyebrow dark">Exploración del producto</p><h2>Una elección imaginaria para probar la experiencia</h2><p>Los personajes proceden de obras literarias. Cargos, partidos, territorios y métricas son inventados para demostrar la interfaz. Ningún indicador representa desempeño real.</p></div></section>
+  <section class="stats" aria-label="Resumen"><article><strong id="total">0</strong><span>perfiles de demostración</span></article><article><strong id="contests">0</strong><span>contiendas ficticias</span></article><article><strong id="works">0</strong><span>obras citadas</span></article></section>
+  <section class="dashboard" aria-labelledby="chart-title"><div><p class="eyebrow dark">Dashboard</p><h2 id="chart-title">Personajes por tipo de cargo</h2><p>Conteo de registros ficticios visibles con los filtros seleccionados.</p></div><div id="chart" class="chart" role="img" aria-label="Gráfico de barras: personajes por tipo de cargo"></div></section>
+  <section class="panel" aria-labelledby="list-title"><div class="panel-head"><div><p class="eyebrow dark">Directorio</p><h2 id="list-title">Perfiles literarios</h2></div><p id="count" role="status" aria-live="polite"></p></div><div class="toolbar"><label>Buscar personaje<input id="search" type="search" placeholder="Nombre u obra"></label><label>Tipo de cargo<select id="office"><option value="">Todos los cargos</option></select></label><label>Territorio ficticio<select id="place"><option value="">Todos los territorios</option></select></label><button id="clear" type="button">Limpiar filtros</button></div><div id="cards" class="cards"></div><p id="empty" class="empty" hidden>No se encontraron personajes. Prueba otros filtros.</p></section>
+  <aside class="method"><h2>Cómo leer esta demostración</h2><p>Las barras muestran cantidad de fichas, no intención de voto ni calificaciones. Cada ficha enlaza la obra de origen mediante un catálogo literario. En la versión con personas reales, cada dato deberá tener evidencia individual y estado de verificación; nunca se trasladarán las métricas de esta demo a una evaluación pública.</p><a href="https://ine.mx/elecciones-2027/" target="_blank" rel="noopener noreferrer">Consultar el proceso electoral real en el INE ↗</a></aside>
+</main><footer class="wrap">Proyecto independiente · Datos de demostración ficticios · 2026</footer>
+</body></html>
