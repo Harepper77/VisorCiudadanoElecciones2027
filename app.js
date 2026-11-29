@@ -23,11 +23,12 @@ function render(){
   const q=normalized(search.value.trim());
   const visible=characters.filter(x=>(!q||normalized(`${x.name} ${x.work} ${x.author}`).includes(q))&&(!office.value||x.office===office.value)&&(!place.value||x.place===place.value));
   const counts=new Map([...new Set(characters.map(x=>x.office))].sort(collator.compare).map(k=>[k,visible.filter(x=>x.office===k).length]));
+  const max=Math.max(1,...counts.values());
   $('chart').replaceChildren(...[...counts].map(([label,n])=>{
     const row=document.createElement('div');row.className='bar-row';
     const title=document.createElement('span');title.textContent=label;
     const track=document.createElement('div');track.className='track';
-    const fill=document.createElement('div');fill.className='fill';fill.style.width=`${100*n/characters.length*3}%`;track.append(fill);
+    const fill=document.createElement('div');fill.className='fill';fill.style.width=`${100*n/max}%`;track.append(fill);
     const value=document.createElement('strong');value.textContent=String(n);row.append(title,track,value);return row;
   }));
   $('chart').setAttribute('aria-label',[...counts].map(([k,v])=>`${k}: ${v}`).join('; '));
