@@ -44,3 +44,27 @@
 .nolt{background:#fbf4e2;border-left:4px solid #c2a05f;border-radius:6px;padding:10px 14px;font-size:.88rem;margin:16px 0 0}
 .anexo-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
 @media(max-width:760px){.ficha-cols,.anexo-grid{grid-template-columns:1fr}.ficha-meta{margin-left:0;width:100%}}
+
+/* Dashboard: necesidades y presupuesto */
+.pp-filtros{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0 4px}.pp-filtros.inline{margin:6px 0 10px}
+.pp-filtros label{display:grid;gap:6px;font-size:.8rem;font-weight:750;min-width:0;width:min(420px,100%)}.pp-filtros select{width:100%}
+.pp-filtros select{min-height:44px;border:1px solid #9caf9f;border-radius:8px;background:#fff;padding:8px 11px;color:#19332e;font:inherit;font-weight:400}
+.kpis-4{grid-template-columns:repeat(4,1fr)}.kpis-4 strong{font-size:1.6rem}
+.pp-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pp-card{margin:16px 0 0;border:1px solid #dae3da;border-radius:12px;padding:18px 18px 12px;background:#fff;min-width:0}
+.pp-card h3{font-size:1rem;margin:0}.pp-card figcaption p{font-size:.82rem;color:#5c6e64;margin:4px 0 10px}
+.viz{width:100%;height:auto;display:block;font-family:inherit;overflow:visible}
+.viz .axis-label{font-size:12px;fill:#2c4a42}.viz .axis-label.strong,.viz .pt-label.strong{font-weight:800;fill:#0b0b0b}
+.viz .value-label{font-size:12px;fill:#52514e;font-variant-numeric:tabular-nums}
+.viz .tick{font-size:11px;fill:#6b7d72;font-variant-numeric:tabular-nums}.viz .axis-title{font-size:12px;fill:#52514e;font-weight:650}
+.viz .grid{stroke:#e8ede8;stroke-width:1}.viz .median{stroke:#b9c4bc;stroke-width:1}
+.viz .quad{font-size:11px;fill:#8a978f;font-style:italic}.viz .pt-label{font-size:11px;fill:#2c4a42}
+.viz .mark{cursor:pointer;outline:none}.viz .mark:hover path,.viz .mark:hover rect:not([fill=transparent]),.viz .mark:focus path,.viz .mark:focus rect:not([fill=transparent]){filter:brightness(1.12)}
+.viz .mark:focus-visible{outline:2px solid #b07b20}.viz .mark.selected rect[fill=transparent]{fill:#f4f7f3}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.78rem;color:#2c4a42;margin:0 0 10px}.legend .lg{display:inline-flex;align-items:center;gap:6px}.legend i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.pp-tabla{margin:16px 0 0}.pp-tabla summary{cursor:pointer;font-weight:750;color:#176744;padding:8px 0}
+.pp-notas ul{padding-left:18px;font-size:.88rem}.pp-notas li{margin:6px 0}
+.pp-tip{position:fixed;z-index:20;pointer-events:none;background:#fff;border:1px solid #dae3da;border-radius:10px;box-shadow:0 10px 30px #132b2922;padding:10px 12px;font-size:.8rem;max-width:300px}
+.pp-tip strong{display:block;margin-bottom:6px;font-size:.84rem}.pp-tip .tip-row{display:flex;align-items:center;gap:8px;margin:3px 0;color:#52514e}
+.pp-tip .tip-key{width:12px;height:3px;border-radius:2px;flex:none}.pp-tip .tip-val{font-weight:800;color:#0b0b0b;font-variant-numeric:tabular-nums}
+@media(max-width:900px){.pp-grid{grid-template-columns:1fr}.kpis-4{grid-template-columns:repeat(2,1fr)}}
